@@ -131,40 +131,6 @@ function closeMobileMenu() {
   toggler?.setAttribute('aria-expanded', 'false');
 }
 
-/* === 5. ANIMATED COUNTERS === */
-// function initCounters() {
-//   const counters = document.querySelectorAll('.stat-number[data-target]');
-//   if (!counters.length) return;
-
-//   const observer = new IntersectionObserver(entries => {
-//     entries.forEach(entry => {
-//       if (!entry.isIntersecting) return;
-//       animateCounter(entry.target);
-//       observer.unobserve(entry.target);
-//     });
-//   }, { threshold: 0.6 });
-
-//   counters.forEach(counter => observer.observe(counter));
-// }
-
-// function animateCounter(el) {
-//   const target    = parseInt(el.dataset.target, 10);
-//   const startTime = performance.now();
-
-//   function step(now) {
-//     const elapsed  = now - startTime;
-//     const progress = Math.min(elapsed / COUNTER_DURATION, 1);
-//     const value    = Math.floor(easeOutQuad(progress) * target);
-
-//     el.textContent = value.toLocaleString('ar-EG');
-
-//     if (progress < 1) requestAnimationFrame(step);
-//     else el.textContent = target.toLocaleString('ar-EG');
-//   }
-
-//   requestAnimationFrame(step);
-// }
-
 
 /* === 7. FOOTER — DYNAMIC YEAR === */
 function initFooterYear() {
